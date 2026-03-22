@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | ぽんずのイラスト作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <header class="profile-header">
+            <div class="icon-wrapper">
+                <img src="sakuhin/79_20260321184734.jpg" alt="プロフィールアイコン" class="avatar">
+            </div>
+            <h1>ぽんずです。</h1>
+            <p class="bio">
+               TRPG歴(約)8年目、Cocメインに活動中。
+	       <br>部屋素材や立ち絵、イラストを作成しています。(※掲載画像の無断転載＆AI学習禁止✕)
+	       <br>使用デバイス ipad(ibisPaint)/作業BGM　Intersteller Journer
+		<br>ビビットピンク大好き
+            </p>
+            <div class="sns-links">
+                 <a href="https://bsky.app/profile/ponnnnnnnnzu.bsky.social">Bluesky</a> / <a href="https://skima.jp/profile?id=347496">SKIMA</a>
+            </div>
+        </header>
+
+        <hr class="separator">
+
+        <main class="gallery-grid">
+            
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/506_20231120144303.png" alt="nobanoba">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">NOBODY*2 HO.2</span>
+                    <span class="item-date">2024.12.20</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/546_20240113122616.png" alt="arimai">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">Alice is main. HO.4</span>
+                    <span class="item-date">2024.02.02</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/570_20240214161215.png" alt="ninzinn">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">人間失覚殺人癖 HO.2</span>
+                    <span class="item-date">2025.05.13</span>
+                </figcaption>
+            </figure>
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/41_20251218143324.jpg" alt="ninzinn FA">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">にんじん自陣 FA</span>
+                    <span class="item-date">2025.12.20</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/474_20231003024123.png" alt="baisama">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">Bye-Bye Summer Days HO.1</span>
+                    <span class="item-date">2023.10.11</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/61_20240605181815.png" alt="rotoada">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">ロトカ・ヴォルテラの愛堕討ち HO.極道</span>
+                    <span class="item-date">2024.06.05</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/168_20240929145037.jpg" alt="rapurasu">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">ラプラスの遺言</span>
+                    <span class="item-date">2024.09.18</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/262_20250714020012.jpg" alt="rotoada aikata">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">ろとあだ自陣FA</span>
+                    <span class="item-date">2025.10.10</span>
+                </figcaption>
+            </figure>
+
+            <figure class="gallery-item">
+                <div class="image-box">
+                    <img src="sakuhin/179_20241024005646.jpg" alt="bokuroku">
+                </div>
+                <figcaption class="item-info">
+                    <span class="item-title">ぼくらのロクスアモエヌス HO.4</span>
+                    <span class="item-date">2024.10.30</span>
+                </figcaption>
+            </figure>
+
+            </main>
+
+        <footer>
+            <p>&copy; 2026 Ponzudesu.</p>
+        </footer>
+    </div>
+
+    <div id="modal" class="modal">
+        <span class="close">&times;</span>
+        <img class="modal-content" id="full-img">
+    </div>
+
+    <script>
+        const modal = document.getElementById("modal");
+        const fullImg = document.getElementById("full-img");
+
+        // 全てのギャラリー画像にクリックイベントを設定
+        document.querySelectorAll(".image-box img").forEach(img => {
+            img.onclick = function() {
+                modal.style.display = "flex"; // モーダルを表示
+                fullImg.src = this.src;       // クリックした画像のパスを拡大画像に渡す
+            }
+        });
+
+        // 背景または閉じるボタンをクリックしたら閉じる
+        modal.onclick = function() {
+            modal.style.display = "none";
+        }
+    </script>
+
+</body>
+</html>
